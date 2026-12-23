@@ -1,0 +1,11 @@
+{
+  "name": "fleet-dispatch",
+  "private": true,
+  "scripts": {
+    "sim:normal": "npm --prefix simulator run start -- --drivers 50 --speed 1 --scenario normal",
+    "sim:fast": "npm --prefix simulator run start -- --drivers 50 --speed 10 --scenario normal",
+    "sim:compare": "npm --prefix simulator run compare",
+    "sim:scale": "npm --prefix simulator run scale",
+    "test:concurrency": "npm --prefix backend run test"
+  }
+}

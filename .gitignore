@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.env
+osrm-data/
+*.log
+.DS_Store
